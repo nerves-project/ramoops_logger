@@ -90,6 +90,14 @@ def deps do
 end
 ```
 
+Or, if your project uses [Igniter](https://hex.pm/packages/igniter), run:
+
+```sh
+mix igniter.install ramoops_logger
+```
+
+The installer adds the dependency. There's nothing else to set up.
+
 No application configuration is necessary as the defaults should all be fine. If
 you do need to change something, here are the available options for your
 `config.exs` or `target.exs`:
