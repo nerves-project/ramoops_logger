@@ -5,6 +5,14 @@
 
 # Changelog
 
+## v0.4.1
+
+* Changes
+  * Add an optional Igniter installer for Nerves projects. Run
+    `mix igniter.install ramoops_logger` to add the dependency without writing
+    configuration. The installer warns if existing config files still mention
+    the old `RamoopsLogger` backend.
+
 ## v0.4.0
 
 This release replaces the Elixir logger backend with an Erlang logger handler.
